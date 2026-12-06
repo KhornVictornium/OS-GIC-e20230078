@@ -1,0 +1,8 @@
+19669389 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 24 Dec  6 13:55 cp-tiger/garden-saved.txt
+19669390 lrwxrwxrwx 1 gic-khorn-victor gic-khorn-victor 19 Dec  6 13:56 cp-tiger/links/first.txt -> ../garden-saved.txt
+19669389 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 24 Dec  6 13:55 cp-tiger/links/hard.txt
+19669391 lrwxrwxrwx 1 gic-khorn-victor gic-khorn-victor  9 Dec  6 13:55 cp-tiger/links/second.txt -> first.txt
+stored target (first): ../garden-saved.txt
+stored target (second): first.txt
+hard: checkpoint tiger garden
+second: checkpoint tiger garden

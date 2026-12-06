@@ -1,1 +1,9 @@
-b
+
+=== NEW FILE USING THE OLD NAME ===
+19669366 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 12 Dec  6 13:10 rocket-hard.txt
+19669366 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 12 Dec  6 13:10 rocket-saved.txt
+19669379 lrwxrwxrwx 1 gic-khorn-victor gic-khorn-victor 16 Dec  6 13:33 rocket-soft.txt -> rocket-saved.txt
+19669380 -rw-rw-r-- 1 gic-khorn-victor gic-khorn-victor 12 Dec  6 13:35 rocket.txt
+rocket.txt: version 743
+hard: version 666
+soft: version 666

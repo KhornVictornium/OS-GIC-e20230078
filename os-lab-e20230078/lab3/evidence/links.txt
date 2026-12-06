@@ -1,1 +1,24 @@
-a
+
+=== BEFORE RENAME ===
+19669366 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 12 Dec  6 13:10 rocket-hard.txt
+19669366 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 12 Dec  6 13:10 rocket-saved.txt
+19669379 lrwxrwxrwx 1 gic-khorn-victor gic-khorn-victor 16 Dec  6 13:33 rocket-soft.txt -> rocket-saved.txt
+hard: version 666
+soft: version 666
+stored target: rocket-saved.txt
+
+=== AFTER RENAME, BEFORE REPAIR ===
+19669366 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 12 Dec  6 13:10 rocket-hard.txt
+19669366 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 12 Dec  6 13:10 rocket-saved.txt
+19669379 lrwxrwxrwx 1 gic-khorn-victor gic-khorn-victor 16 Dec  6 13:33 rocket-soft.txt -> rocket-saved.txt
+hard: version 666
+stored target: rocket.txt
+soft: cat: missing-rocket-target.txt: No such file or directory
+
+=== AFTER REPAIR ===
+19669366 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 12 Dec  6 13:10 rocket-hard.txt
+19669366 -rw-rw-r-- 2 gic-khorn-victor gic-khorn-victor 12 Dec  6 13:10 rocket-saved.txt
+19669379 lrwxrwxrwx 1 gic-khorn-victor gic-khorn-victor 16 Dec  6 13:33 rocket-soft.txt -> rocket-saved.txt
+stored target: rocket-saved.txt
+hard: version 666
+soft: version 666

@@ -1,0 +1,7 @@
+grep '^pass,' data/events.csv | tee evidence/selected.txt
+grep '^pass,' data/events.csv | cut -d, -f2 | tee evidence/fields.txt
+grep '^pass,' data/events.csv | wc -l > evidence/normal.txt
+grep '^pass,' data/no-match.csv | wc -l > evidence/edge.txt
+grep '^pass,' data/changed.csv | wc -l >> evidence/edge.txt
+cat data/missing.csv > evidence/stdout.txt 2> evidence/stderr.txt
+echo $? > evidence/status.txt
